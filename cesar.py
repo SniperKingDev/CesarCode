@@ -1,7 +1,13 @@
+"""Code César : chaque lettre est décalée de 9 rangs (a -> j, b -> k).
+
+Les accents sont retirés avant le chiffrement.
+Créé le 23/12/2026.
+"""
+
 import string       # fournit les alphabets a-z et A-Z
 import unicodedata  # permet de séparer une lettre de son accent
 
-DECALAGE = 9  # nombre de lettres de décalage : a devient j
+DECALAGE = 9  # nombre de lettres de décalage
 
 
 def retirer_accents(texte):
@@ -34,10 +40,16 @@ def chiffrer(texte, decalage=DECALAGE):
 
 
 def main():
-    mot = input("Entre un mot : ")
-    print("Code César :", chiffrer(mot))
-    #créer le 23/12/2026
+    """Chiffre des mots jusqu'à ce que l'utilisateur tape q."""
+    while True:  # répète tant qu'on ne sort pas avec break
+        mot = input("Entre un mot (q pour quitter) : ")
+
+        if mot.lower() == "q":
+            break  # sort de la boucle
+
+        print("Code César :", chiffrer(mot))
 
 
+# Lance main() seulement si on exécute ce fichier directement
 if __name__ == "__main__":
     main()
