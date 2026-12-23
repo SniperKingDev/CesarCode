@@ -36,6 +36,7 @@ def chiffrer(texte, decalage=DECALAGE):
 def main():
     mot = input("Entre un mot : ")
     print("Code César :", chiffrer(mot))
+    #créer le 23/12/2026
 
 
 if __name__ == "__main__":
