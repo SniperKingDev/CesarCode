@@ -53,3 +53,6 @@ def main():
 # Lance main() seulement si on exécute ce fichier directement
 if __name__ == "__main__":
     main()
+
+# fait le 23/12/2026
+#SniperKingDev all rights reserved
